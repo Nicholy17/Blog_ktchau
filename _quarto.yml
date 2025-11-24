@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Análise de Dados - Meu Blog"
+  description: "Blog para atividades de análise de dados"
+  site-url: https://github.com/Nicholy17  
+  repo-url: https://github.com/Nicholy17/Blog_ktchau
+  repo-actions: [edit, issue]
+  
+  navbar:
+    background: primary
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: Sobre
+    right:
+      - icon: github
+        href: https://github.com/Nicholy17
+      - icon: linkedin
+        href: https://www.linkedin.com/in/nicholy-nayane-b46645210/
+
+blog:
+  title: "Atividades de Análise"
+  description: "Posts das atividades realizadas"
+  page-size: 5
+  new-post: template.qmd
+
+format:
+  html:
+    theme: [cosmo, darkly]
+    css: styles.css
+    toc: true
+    toc-location: left
+    mainfont: Arial
+    fontsize: 14pt
+    page-layout: full
+
+execute:
+  enabled: true  # ⬅️ ESTA LINHA ESTAVA FALTANDO!
+  echo: true
+  warning: false
+  error: false
+
+metadata:
+  author: "Nicholy N Souza"
+  date: "2025"

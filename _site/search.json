@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/atividade03.html",
+    "href": "posts/atividade03.html",
+    "title": "Regressão Linear - Anos de Estudo vs Salário",
+    "section": "",
+    "text": "Nesta atividade, analisei a relação entre anos de estudo e salário usando regressão linear com cálculo matricial, conforme aprendido em sala."
+  },
+  {
+    "objectID": "posts/atividade03.html#introdução",
+    "href": "posts/atividade03.html#introdução",
+    "title": "Regressão Linear - Anos de Estudo vs Salário",
+    "section": "",
+    "text": "Nesta atividade, analisei a relação entre anos de estudo e salário usando regressão linear com cálculo matricial, conforme aprendido em sala."
+  },
+  {
+    "objectID": "posts/atividade03.html#código-implementado",
+    "href": "posts/atividade03.html#código-implementado",
+    "title": "Regressão Linear - Anos de Estudo vs Salário",
+    "section": "Código Implementado",
+    "text": "Código Implementado"
+  },
+  {
+    "objectID": "posts/atividade01.html",
+    "href": "posts/atividade01.html",
+    "title": "Cotação do Dólar - Março/2016",
+    "section": "",
+    "text": "Nesta atividade, analisei a cotação histórica do dólar no mês de março de 2016 usando a API do Banco Central."
+  },
+  {
+    "objectID": "posts/atividade01.html#introdução",
+    "href": "posts/atividade01.html#introdução",
+    "title": "Cotação do Dólar - Março/2016",
+    "section": "",
+    "text": "Nesta atividade, analisei a cotação histórica do dólar no mês de março de 2016 usando a API do Banco Central."
+  },
+  {
+    "objectID": "posts/atividade01.html#código-implementado",
+    "href": "posts/atividade01.html#código-implementado",
+    "title": "Cotação do Dólar - Março/2016",
+    "section": "Código Implementado",
+    "text": "Código Implementado"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "blog_ktchau",
+    "section": "",
+    "text": "Cotação do Dólar - Março/2016\n\n\n\neconomia\n\npython\n\napi\n\n\n\nAnálise da cotação do dólar usando API do Banco Central\n\n\n\n\n\nMar 11, 2026\n\n\nNicholy Souza\n\n\n\n\n\n\n\n\n\n\n\n\nMonitoramento de Frota de Ônibus - SPTrans\n\n\n\ntransporte\n\ngeolocalização\n\njavascript\n\n\n\nMapa interativo com paradas e posições em tempo real usando API da SPTrans\n\n\n\n\n\nMar 11, 2026\n\n\nNicholy Souza\n\n\n\n\n\n\n\n\n\n\n\n\nRegressão Linear - Anos de Estudo vs Salário\n\n\n\nestatística\n\npython\n\nmachine-learning\n\n\n\nAnálise da relação entre educação e renda usando regressão linear\n\n\n\n\n\nMar 11, 2026\n\n\nNicholy Souza\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nNov 14, 2025\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nNov 11, 2025\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/atividade02.html",
+    "href": "posts/atividade02.html",
+    "title": "Monitoramento de Frota de Ônibus - SPTrans",
+    "section": "",
+    "text": "Nesta atividade, criei um mapa interativo mostrando as paradas e posições em tempo real da linha 875P-10 usando a API oficial da SPTrans."
+  },
+  {
+    "objectID": "posts/atividade02.html#introdução",
+    "href": "posts/atividade02.html#introdução",
+    "title": "Monitoramento de Frota de Ônibus - SPTrans",
+    "section": "",
+    "text": "Nesta atividade, criei um mapa interativo mostrando as paradas e posições em tempo real da linha 875P-10 usando a API oficial da SPTrans."
+  },
+  {
+    "objectID": "posts/atividade02.html#código-implementado",
+    "href": "posts/atividade02.html#código-implementado",
+    "title": "Monitoramento de Frota de Ônibus - SPTrans",
+    "section": "Código Implementado",
+    "text": "Código Implementado"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  }
+]

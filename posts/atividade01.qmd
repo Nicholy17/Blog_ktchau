@@ -1,0 +1,55 @@
+---
+title: "Cotação do Dólar - Março/2016"
+description: "Análise da cotação do dólar usando API do Banco Central"
+author: "Nicholy Souza"
+date: "2025-15-11"
+categories: [economia, python, api]
+format: html
+---
+
+## Introdução
+
+Nesta atividade, analisei a cotação histórica do dólar no mês de março de 2016 usando a API do Banco Central.
+
+## Código Implementado
+
+```{python}
+# | echo: true
+# | warning: false
+# | message: false
+
+import requests
+import pandas as pd
+import plotly.express as px
+from datetime import datetime
+import calendar
+
+print("=== ATIVIDADE 1 - COTAÇÃO DO DÓLAR ===\n")
+
+def pegar_cotacao_dolar(mes_ano):
+    try:
+        data_inicio = datetime.strptime(mes_ano, "%m%Y")
+        ultimo_dia = calendar.monthrange(data_inicio.year, data_inicio.month)[1]
+        data_fim = data_inicio.replace(day=ultimo_dia)
+        
+        data_inicio_str = data_inicio.strftime("%m-%d-%Y")
+        data_fim_str = data_fim.strftime("%m-%d-%Y")
+        
+        url = f"https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='{data_inicio_str}'&@dataFinalCotacao='{data_fim_str}'&$top=100&$format=json"
+        
+        print(f"Buscando cotações de {data_inicio.strftime('%d/%m/%Y')} a {data_fim.strftime('%d/%m/%Y')}")
+        response = requests.get(url)
+        
+        if response.status_code == 200:
+            dados = response.json()
+            return dados
+        else:
+            print(f"Erro na API: {response.status_code}")
+            return None
+            
+    except Exception as e:
+        print(f"Erro ao processar: {e}")
+        return None
+
+mes_ano = "032016"
+dados_brutos = pegar_cotacao_dolar(mes_ano)
