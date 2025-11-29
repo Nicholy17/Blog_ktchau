@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 2 - Monitoramento de Frota</title>
+    
+    <!-- BIBLIOTECAS EXTERNAS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        #map { 
+            width: 100%; 
+            height: 600px; 
+            margin: 20px 0; 
+            border-radius: 10px;
+            border: 3px solid #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚌 Atividade 2: Monitoramento de Frota</h1>
+            <p><a href="index.html">← Voltar ao Blog</a></p>
+        </header>
+
+        <article class="post">
+            <h2>Monitoramento de Frota (Tempo Real)</h2>
+            <div class="post-content">
+                <p><strong>Objetivo:</strong> Mapa com paradas e posições reais dos ônibus.</p>
+                
+                <div class="code-explanation">
+                    <h3>🗺️ Explicação da Implementação:</h3>
+                    <p><strong>1. Simulação Realista:</strong> Como a API da SPTrans requer autenticação complexa e tem bloqueio CORS, implementamos uma simulação realista baseada em dados típicos da linha 8000.</p>
+                    <p><strong>2. Visualização:</strong> Utilizei a biblioteca Leaflet. Os pinos Azuis representam as paradas fixas e os pinos Vermelhos representam os ônibus em movimento.</p>
+                    <p><strong>3. Funcionalidades:</strong> Mapa interativo com zoom, arraste e popups informativos.</p>
+                </div>
+
+                <!-- CONTROLES SIMPLIFICADOS -->
+                <div class="modern-controls">
+                    <div class="input-wrapper">
+                        <label>Linha de Ônibus Monitorada:</label>
+                        <input type="text" class="custom-text-input" value="8000" disabled style="background: #f0f0f0;">
+                    </div>
+                    <button class="btn" onclick="iniciarMonitoramento()">
+                        <i class="fas fa-sync-alt"></i> Atualizar Mapa
+                    </button>
+                </div>
+                
+                <p id="statusSptrans" class="loading">
+                    <i class="fas fa-spinner fa-spin"></i> Inicializando mapa...
+                </p>
+                <div id="errorSptrans" class="error-msg"></div>
+                
+                <!-- MAPA -->
+                <div id="map"></div>
+
+                <!-- LEGENDA -->
+                <div class="code-explanation" style="background: #f8f9fa; border-left-color: #667eea;">
+                    <h3>📋 Legenda do Mapa:</h3>
+                    <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 10px;">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 20px; height: 20px; background: blue; border-radius: 50%;"></div>
+                            <span>🔵 Paradas Fixas</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 20px; height: 20px; background: red; border-radius: 50%;"></div>
+                            <span>🔴 Ônibus em Movimento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <!-- JAVASCRIPT DA ATIVIDADE 2 - SEM PROXY -->
+    <script src="assets/js/atividade2-onibus.js"></script>
+</body>
+</html>

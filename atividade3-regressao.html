@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 3 - Regressão Linear</title>
+    
+    <!-- BIBLIOTECAS EXTERNAS -->
+    <script src="https://cdn.plot.ly/plotly-2.26.0.min.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📐 Atividade 3: Regressão Linear</h1>
+            <p><a href="index.html">← Voltar ao Blog</a></p>
+        </header>
+
+        <article class="post">
+            <h2>Regressão Linear</h2>
+            <div class="post-content">
+                <p><strong>Objetivo:</strong> Calcular uma regressão linear (Anos de Estudo vs Salário).</p>
+                
+                <div class="code-explanation">
+                    <h3>🧮 Explicação da Implementação:</h3>
+                    <p><strong>Fórmula Matricial:</strong> Implementação manual da equação normal para encontrar os coeficientes Beta (intercepto e inclinação):</p>
+                    <div class="formula">β = (X<sup>T</sup>X)<sup>-1</sup>X<sup>T</sup>y</div>
+                    <p>O código realiza a transposição da matriz X, a multiplicação de matrizes e o cálculo da inversa para obter a reta de melhor ajuste.</p>
+                </div>
+
+                <!-- CONTROLES -->
+                <div style="text-align: center; margin: 20px 0;">
+                    <button class="btn" onclick="calcularRegressao()">
+                        <i class="fas fa-calculator"></i> Calcular Regressão
+                    </button>
+                </div>
+
+                <!-- GRÁFICO -->
+                <div id="chart3"></div>
+
+                <!-- RESULTADOS -->
+                <div id="resultados" style="display:none;" class="code-explanation">
+                    <h3>📊 Resultados da Regressão:</h3>
+                    <p><strong>Equação da Reta:</strong> <span id="equacao" style="font-weight:bold; color:#764ba2;"></span></p>
+                    <p><strong>Coeficiente de Determinação (R²):</strong> <span id="rQuadrado" style="font-weight:bold; color:#667eea;"></span></p>
+                    <p><strong>Interpretação:</strong> Cada ano adicional de estudo aumenta o salário em aproximadamente R$ <span id="impactoSalario" style="font-weight:bold;"></span>.</p>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <!-- JAVASCRIPT DA ATIVIDADE 3 -->
+    <script src="assets/js/atividade3-regressao.js"></script>
+</body>
+</html>

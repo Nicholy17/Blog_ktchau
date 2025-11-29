@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 1 - Cotação do Dólar</title>
+    
+    <!-- BIBLIOTECAS EXTERNAS -->
+    <script src="https://cdn.plot.ly/plotly-2.26.0.min.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Atividade 1: Cotação do Dólar</h1>
+            <p><a href="index.html">← Voltar ao Blog</a></p>
+        </header>
+
+        <article class="post">
+            <h2>Cotação do Dólar por Período</h2>
+            <div class="post-content">
+                <p><strong>Objetivo:</strong> Criar uma rotina que consulta a API do Banco Central para obter as cotações do dólar em um período específico.</p>
+                
+                <div class="code-explanation">
+                    <h3>🔍 Explicação da Implementação:</h3>
+                    <p><strong>1. Entrada de Dados:</strong> Configurado para março/2016 conforme solicitado.</p>
+                    <p><strong>2. Processamento:</strong> O algoritmo calcula automaticamente o último dia do mês para enviar a requisição correta à API do Banco Central.</p>
+                    <p><strong>3. Gap Filling (Preenchimento):</strong> Como a API não retorna dados em feriados e fins de semana, o código mantém o valor do último dia útil anterior para garantir a continuidade do gráfico.</p>
+                </div>
+
+                <!-- CONTROLES -->
+                <div class="modern-controls">
+                    <div class="input-wrapper">
+                        <label for="dataMesAno"><i class="far fa-calendar-alt"></i> Período da Cotação:</label>
+                        <input type="month" id="dataMesAno" class="custom-date-input" value="2016-03" disabled>
+                        <small style="color: #666; font-size: 0.9em;">Configurado para Março/2016</small>
+                    </div>
+                    <button class="btn" onclick="buscarDadosDolar()">
+                        <i class="fas fa-chart-line"></i> Gerar Gráfico
+                    </button>
+                </div>
+
+                <p id="loading1" class="loading" style="display: none;">
+                    <i class="fas fa-spinner fa-spin"></i> Carregando dados do Banco Central...
+                </p>
+                
+                <!-- GRÁFICO -->
+                <div id="chart1"></div>
+            </div>
+        </article>
+    </div>
+
+    <!-- JAVASCRIPT DA ATIVIDADE 1 -->
+    <script src="assets/js/atividade1-dolar.js"></script>
+</body>
+</html>
